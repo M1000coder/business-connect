@@ -1,0 +1,186 @@
+[
+ {
+  "name": "Pipeline value",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Open deals",
+    "default": 42.0
+   },
+   {
+    "label": "Average deal (\u20ac)",
+    "default": 1800.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Expected revenue",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Pipeline (\u20ac)",
+    "default": 75600.0
+   },
+   {
+    "label": "Win rate (%)",
+    "default": 28.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Conversion rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Won deals",
+    "default": 14.0
+   },
+   {
+    "label": "Total deals",
+    "default": 50.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Follow-ups per day",
+  "unit": "per day",
+  "fields": [
+   {
+    "label": "Active contacts",
+    "default": 120.0
+   },
+   {
+    "label": "Touch every days",
+    "default": 14.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Response rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Replies",
+    "default": 36.0
+   },
+   {
+    "label": "Messages sent",
+    "default": 180.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Customer lifetime value",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Monthly revenue (\u20ac)",
+    "default": 95.0
+   },
+   {
+    "label": "Months retained",
+    "default": 18.0
+   },
+   {
+    "label": "Margin (%)",
+    "default": 60.0
+   }
+  ],
+  "expr": "a*b*c/100"
+ },
+ {
+  "name": "Acquisition cost",
+  "unit": "\u20ac/customer",
+  "fields": [
+   {
+    "label": "Marketing spend (\u20ac)",
+    "default": 2400.0
+   },
+   {
+    "label": "New customers",
+    "default": 32.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Churn rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Lost customers",
+    "default": 6.0
+   },
+   {
+    "label": "Start customers",
+    "default": 210.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Meetings to close",
+  "unit": "meetings",
+  "fields": [
+   {
+    "label": "Deals won",
+    "default": 14.0
+   },
+   {
+    "label": "Meetings held",
+    "default": 56.0
+   }
+  ],
+  "expr": "b/a"
+ },
+ {
+  "name": "Referral share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Referral customers",
+    "default": 18.0
+   },
+   {
+    "label": "New customers",
+    "default": 32.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Dormant contacts",
+  "unit": "contacts",
+  "fields": [
+   {
+    "label": "Total contacts",
+    "default": 640.0
+   },
+   {
+    "label": "Active last 90 days",
+    "default": 388.0
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Sales cycle days",
+  "unit": "days",
+  "fields": [
+   {
+    "label": "Total days to close",
+    "default": 840.0
+   },
+   {
+    "label": "Deals closed",
+    "default": 14.0
+   }
+  ],
+  "expr": "a/b"
+ }
+]
